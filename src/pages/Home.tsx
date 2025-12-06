@@ -43,14 +43,14 @@ const Home = () => {
 
   const testimonials: Testimonial[] = [
     {
-      name: 'Sarah Johnson',
+      name: 'Jannat Al Arafath',
       role: 'CTO',
       company: 'TechFlow Inc.',
       content: 'NovaStack transformed our cloud infrastructure, reducing costs by 40% while improving performance.',
       rating: 5
     },
     {
-      name: 'Michael Chen',
+      name: 'Jannat Al Arafath',
       role: 'CEO',
       company: 'InnovateLabs',
       content: 'Their AI solutions helped us automate processes we never thought possible. Exceptional team!',

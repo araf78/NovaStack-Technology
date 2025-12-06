@@ -301,7 +301,7 @@ const Contact = () => {
                     San Francisco, CA 94107
                   </p>
                   <div className="mt-6">
-                    <button className="btn-secondary">
+                    <button className="!bg-secondary-600 hover:bg-secondary-700 !text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105 hover:shadow-lg">
                       Get Directions
                     </button>
                   </div>
